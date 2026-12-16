@@ -2,7 +2,7 @@
   "source": "ธนาคารแห่งประเทศไทย",
   "dataset": "อัตราแลกเปลี่ยนถัวเฉลี่ยของธนาคารพาณิชย์ในกรุงเทพมหานคร",
   "note": "ค่าเป็นบาทต่อ 1 หน่วยเงินต่างประเทศ (แปลงจากหน่วยที่ ธปท. ประกาศแล้ว)",
-  "fetchedAt": "2026-12-16T05:07:08.694Z",
+  "fetchedAt": "2026-12-16T20:22:05.457Z",
   "rates": {
     "JPY": {
       "period": "2026-12-15",
@@ -78,9 +78,9 @@
     }
   },
   "errors": {
-    "KRW": "ไม่มีข้อมูลในช่วง 2026-12-02 ถึง 2026-12-16: {\"result\":{\"timestamp\":\"2026-12-16 12:07:04\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
-    "TWD": "ไม่มีข้อมูลในช่วง 2026-12-02 ถึง 2026-12-16: {\"result\":{\"timestamp\":\"2026-12-16 12:07:05\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
-    "VND": "ไม่มีข้อมูลในช่วง 2026-12-02 ถึง 2026-12-16: {\"result\":{\"timestamp\":\"2026-12-16 12:07:06\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
-    "LAK": "ไม่มีข้อมูลในช่วง 2026-12-02 ถึง 2026-12-16: {\"result\":{\"timestamp\":\"2026-12-16 12:07:07\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}"
+    "KRW": "ไม่มีข้อมูลในช่วง 2026-12-03 ถึง 2026-12-17: {\"result\":{\"timestamp\":\"2026-12-17 03:22:00\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
+    "TWD": "ไม่มีข้อมูลในช่วง 2026-12-03 ถึง 2026-12-17: {\"result\":{\"timestamp\":\"2026-12-17 03:22:01\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
+    "VND": "ไม่มีข้อมูลในช่วง 2026-12-03 ถึง 2026-12-17: {\"result\":{\"timestamp\":\"2026-12-17 03:22:03\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
+    "LAK": "ไม่มีข้อมูลในช่วง 2026-12-03 ถึง 2026-12-17: {\"result\":{\"timestamp\":\"2026-12-17 03:22:03\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}"
   }
 }
