@@ -2,85 +2,85 @@
   "source": "ธนาคารแห่งประเทศไทย",
   "dataset": "อัตราแลกเปลี่ยนถัวเฉลี่ยของธนาคารพาณิชย์ในกรุงเทพมหานคร",
   "note": "ค่าเป็นบาทต่อ 1 หน่วยเงินต่างประเทศ (แปลงจากหน่วยที่ ธปท. ประกาศแล้ว)",
-  "fetchedAt": "2026-12-17T17:16:20.505Z",
+  "fetchedAt": "2026-12-18T16:51:45.972Z",
   "rates": {
     "JPY": {
-      "period": "2026-12-17",
-      "mid": 0.210126,
-      "selling": 0.213259,
-      "buying_transfer": 0.206992,
+      "period": "2026-12-18",
+      "mid": 0.211225,
+      "selling": 0.214245,
+      "buying_transfer": 0.208205,
       "unit_in_source": 100,
       "name_th": "ญี่ปุ่น : เยน (100 เยน) (JPY)"
     },
     "CNY": {
-      "period": "2026-12-17",
-      "mid": 5.0653,
-      "selling": 5.1159,
-      "buying_transfer": 5.0146,
+      "period": "2026-12-18",
+      "mid": 5.0808,
+      "selling": 5.1289,
+      "buying_transfer": 5.0326,
       "unit_in_source": 1,
       "name_th": "จีน : หยวน เรนมินบิ (CNY)"
     },
     "HKD": {
-      "period": "2026-12-17",
-      "mid": 4.345,
-      "selling": 4.3808,
-      "buying_transfer": 4.3092,
+      "period": "2026-12-18",
+      "mid": 4.3517,
+      "selling": 4.3851,
+      "buying_transfer": 4.3183,
       "unit_in_source": 1,
       "name_th": "ฮ่องกง : ดอลลาร์ (HKD) "
     },
     "SGD": {
-      "period": "2026-12-17",
-      "mid": 26.0859,
-      "selling": 26.3704,
-      "buying_transfer": 25.8014,
+      "period": "2026-12-18",
+      "mid": 26.1661,
+      "selling": 26.4434,
+      "buying_transfer": 25.8887,
       "unit_in_source": 1,
       "name_th": "สิงคโปร์ : ดอลลาร์ (SGD) "
     },
     "MYR": {
-      "period": "2026-12-17",
-      "mid": 8.1355,
-      "selling": 8.2395,
-      "buying_transfer": 8.0315,
+      "period": "2026-12-18",
+      "mid": 8.1648,
+      "selling": 8.2686,
+      "buying_transfer": 8.0609,
       "unit_in_source": 1,
       "name_th": "มาเลเซีย : ริงกิต (MYR)"
     },
     "USD": {
-      "period": "2026-12-17",
-      "mid": 34.0229,
-      "selling": 34.1814,
-      "buying_transfer": 33.8643,
+      "period": "2026-12-18",
+      "mid": 34.0874,
+      "selling": 34.2455,
+      "buying_transfer": 33.9292,
       "unit_in_source": 1,
       "name_th": "สหรัฐอเมริกา : ดอลลาร์ (USD)"
     },
     "EUR": {
-      "period": "2026-12-17",
-      "mid": 36.3309,
-      "selling": 36.6612,
-      "buying_transfer": 36.0005,
+      "period": "2026-12-18",
+      "mid": 36.5064,
+      "selling": 36.8231,
+      "buying_transfer": 36.1897,
       "unit_in_source": 1,
       "name_th": "ยูโรโซน : ยูโร (EUR)"
     },
     "GBP": {
-      "period": "2026-12-17",
-      "mid": 43.4057,
-      "selling": 43.8046,
-      "buying_transfer": 43.0068,
+      "period": "2026-12-18",
+      "mid": 43.5977,
+      "selling": 43.987,
+      "buying_transfer": 43.2084,
       "unit_in_source": 1,
       "name_th": "อังกฤษ : ปอนด์สเตอร์ลิง (GBP)"
     },
     "AUD": {
-      "period": "2026-12-17",
-      "mid": 21.7732,
-      "selling": 22.1508,
-      "buying_transfer": 21.3955,
+      "period": "2026-12-18",
+      "mid": 21.9824,
+      "selling": 22.3576,
+      "buying_transfer": 21.6072,
       "unit_in_source": 1,
       "name_th": "ออสเตรเลีย : ดอลลาร์ (AUD)"
     }
   },
   "errors": {
-    "KRW": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 00:16:14\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
-    "TWD": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 00:16:16\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
-    "VND": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 00:16:18\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
-    "LAK": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 00:16:18\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}"
+    "KRW": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 23:51:39\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
+    "TWD": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 23:51:41\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
+    "VND": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 23:51:43\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}",
+    "LAK": "ไม่มีข้อมูลในช่วง 2026-12-04 ถึง 2026-12-18: {\"result\":{\"timestamp\":\"2026-12-18 23:51:44\",\"api\":\"Daily Weighted-average Interbank Exchange Rate - THB / USD\",\"data\":null}}"
   }
 }
